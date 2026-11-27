@@ -1,40 +1,26 @@
 <div align="center">
 
-### Hey, I'm Dillan 👋
+### dmori-dev
 
-Builder. Tinkerer. Homelab-first.  
-I ship small tools that quietly fix annoying things.
-
-<p>
-  <img src="https://img.shields.io/badge/homelab-always_building-1f6feb" alt="Homelab" />
-  <img src="https://img.shields.io/badge/stack-whatever_works-9333ea" alt="Stack: whatever works" />
-  <img src="https://img.shields.io/github/followers/dmori-dev?label=followers&style=flat" alt="Followers" />
-</p>
+Homelab-first. Build what I need, keep what works.
 
 </div>
 
 ---
 
-### 🛠️ What I'm building
+### Projects
 
-- **[fn-key-chameleon](https://github.com/dmori-dev/fn-key-chameleon)** — A Windows tray app that auto-flips the Logitech MX Keys' hardware Fn-lock when you focus Excel. F2/F4/F9 Just Work in spreadsheets, and the top row goes back to media/brightness everywhere else. Pure HID++, no Logi Options+ needed.
-- **[aurral-babysitter](https://github.com/dmori-dev/aurral-babysitter)** — A plugin for [Aurral](https://github.com/lklynet/aurral) that auto-approves harmless blocked downloads and retries failed ones on a cooldown. No more "click Search" clicks.
+- **[fn-key-chameleon](https://github.com/dmori-dev/fn-key-chameleon)** — Windows tray app. Auto-flips the MX Keys Fn-lock when Excel is focused, back when it isn't. Pure HID++, no Logi Options+.
+- **[aurral-babysitter](https://github.com/dmori-dev/aurral-babysitter)** — Plugin for [Aurral](https://github.com/lklynet/aurral). Auto-approves blocked downloads with a safe duration mismatch, retries failed ones on a cooldown.
 
-### 🏠 In the homelab
+### Stack
 
-A single Ubuntu box runs most of my life: Nextcloud, Frigate NVR, Gitea, Aurral, a handful of Claude Code sessions wired up to Telegram bots. If a SaaS I use costs more than $5/mo, I eventually try to self-host it.
+Python, PowerShell, JS. Docker on Ubuntu. Windows at the desk.
 
-### 🧭 Currently exploring
+### Homelab
 
-- Writing plugins for self-hosted tools (first: Aurral)
-- AI-assisted development as an actual workflow, not a demo
-- Making keyboard/OS tools that stay out of the way until they're useful
+One box runs Nextcloud, Frigate, Gitea, Aurral, a few Claude Code agents wired to Telegram. SaaS gets self-hosted when it starts costing real money.
 
-### 📬 Reach
+### Reach
 
-- Prefer async: open an issue on any repo above
-- Windows + macOS + Linux (in that order of daily use)
-
-<div align="center">
-  <sub>⚡ Pushed from a very opinionated homelab.</sub>
-</div>
+Open an issue on any repo.
