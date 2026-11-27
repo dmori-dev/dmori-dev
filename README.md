@@ -5,7 +5,7 @@
 **Homelab-first. Build what I need, keep what works.**
 
 <p>
-  <img src="https://img.shields.io/badge/homelab-always_on-1f6feb?style=flat-square" alt="Homelab" />
+  <img src="https://img.shields.io/badge/homelab-always_on-1f6feb?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDJhMiAyIDAgMCAwLTIgMnYyYTIgMiAwIDAgMCAyIDJoMTZhMiAyIDAgMCAwIDItMlY0YTIgMiAwIDAgMC0yLTJIem0wIDMuNWEuNzUuNzUgMCAxIDEgMC0xLjUuNzUuNzUgMCAwIDEgMCAxLjVaTTcgNWEuNzUuNzUgMCAxIDEgMC0xLjUuNzUuNzUgMCAwIDEgMCAxLjVaTTQgOWEyIDIgMCAwIDAtMiAydjJhMiAyIDAgMCAwIDIgMmgxNmEyIDIgMCAwIDAgMi0ydi0yYTIgMiAwIDAgMC0yLTJaTTUuNSAxMmEuNzUuNzUgMCAxIDEgMC0xLjUuNzUuNzUgMCAwIDEgMCAxLjVaTTcgMTJhLjc1Ljc1IDAgMSAxIDAtMS41Ljc1Ljc1IDAgMCAxIDAgMS41Wk00IDE2YTIgMiAwIDAgMC0yIDJ2MmEyIDIgMCAwIDAgMiAyaDE2YTIgMiAwIDAgMCAyLTJ2LTJhMiAyIDAgMCAwLTItMlpNNS41IDE5YS43NS43NSAwIDEgMSAwLTEuNS43NS43NSAwIDAgMSAwIDEuNVpNNyAxOWEuNzUuNzUgMCAxIDEgMC0xLjUuNzUuNzUgMCAwIDEgMCAxLjVaIi8+PC9zdmc+&logoColor=white" alt="Homelab" />
   <img src="https://img.shields.io/badge/stack-whatever_works-9333ea?style=flat-square" alt="Stack" />
   <img src="https://img.shields.io/badge/platform-windows%20%7C%20linux-0ea5e9?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/github/followers/dmori-dev?style=flat-square&logo=github&label=followers&color=1f2937" alt="Followers" />
