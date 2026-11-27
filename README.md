@@ -65,5 +65,16 @@ One Ubuntu box runs Nextcloud, Frigate, Gitea, Aurral, and a few Claude Code age
 </div>
 
 <div align="center">
-  <sub>Open an issue on any repo above.</sub>
+
+### ☕ Support
+
+If something I built saved you time, you can send a thanks.
+
+<p>
+  <a href="https://buymeacoffee.com/dmori.dev"><img src="https://img.shields.io/badge/buy%20me%20a-coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+  <a href="https://venmo.com/u/dillanmori1"><img src="https://img.shields.io/badge/venmo-%40dillanmori1-3d95ce?style=for-the-badge&logo=venmo&logoColor=white" alt="Venmo" /></a>
+</p>
+
+<sub>Everything is free and open source — no pressure. Just open an issue on any repo above if you hit a bug.</sub>
+
 </div>
